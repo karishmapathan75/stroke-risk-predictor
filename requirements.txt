@@ -1,0 +1,7 @@
+streamlit
+torch
+lightgbm
+scikit-learn
+numpy
+pandas
+joblib
